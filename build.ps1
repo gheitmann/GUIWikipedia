@@ -63,6 +63,8 @@ $hash = (Get-FileHash $zip -Algorithm SHA256).Hash.ToLower()
 $mpe1 = Join-Path $Output ("GUIWikipedia-{0}.mpe1" -f $Version)
 python (Join-Path $root "tools\build_mpe1.py") --config (Join-Path $root "packaging\mpe1.json") --output $mpe1
 if ($LASTEXITCODE -ne 0) { throw "MPE1 build failed." }
+python (Join-Path $root "tools\verify_mpe1.py") $mpe1
+if ($LASTEXITCODE -ne 0) { throw "MPE1 verification failed." }
 
 Write-Host "Built $dll"
 Write-Host "Packaged $zip"
