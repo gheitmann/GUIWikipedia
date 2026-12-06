@@ -1,0 +1,68 @@
+# Wikipedia plugin for MediaPortal 1.39
+
+Standalone patched **GUIWikipedia** window plugin for MediaPortal 1.39. The
+plugin is independent of any skin project. **DefaultWideHD is the primary
+skin**; Backdrop, Titan, Apollo and MayaHD layouts are included, and a generic
+fallback covers other skins.
+
+The plugin is built from the MediaPortal 1.39 source
+(`mediaportal/WindowPlugins/GUIWikipedia`) with the image and caption fixes
+documented in the original Backdrop investigation. The assembly version stays
+**1.39.0.0** because the plugin uses `CompatibleVersion("Own")`; MediaPortal
+1.39 rejects a plugin whose assembly version is newer than `MediaPortal.exe`.
+
+## Fixes
+
+- Image URLs are resolved through the MediaWiki API instead of scraping the
+  file description page.
+- Protocol-relative URLs and HTML entities are normalised.
+- Rendered thumbnails are preferred, so SVG article images become PNG.
+- A descriptive user agent is used; Wikimedia no longer rejects the request
+  with HTTP 429.
+- Local image names are sanitised; downloads go to a temporary file and are
+  moved into place.
+- Image captions are cleaned of wiki markup and nested links.
+- Control 5 is a `textboxscrollup`, so long image descriptions scroll instead
+  of being clipped.
+
+## Install
+
+The release page provides an MPE1 (recommended) and a portable ZIP.
+
+1. Close MediaPortal.
+2. Install `GUIWikipedia-1.39.0.4.mpe1`.
+3. The MPE1 replaces `GUIWikipedia.dll` and the `wikipedia.xml` of the included
+   skins. It also installs a generic fallback for other skins.
+4. Start MediaPortal and open Wikipedia.
+
+The MPE1 replaces the skin file. Uninstalling removes the patched file; keep a
+backup of the original `wikipedia.xml` if you want to restore the stock skin
+layout. A manual ZIP install is included for users who prefer to copy files.
+
+If a previous build was already loaded, remove its entry from
+`%ProgramData%\Team MediaPortal\MediaPortal\IncompatiblePlugins.xml` before
+installing this build.
+
+## Build
+
+```powershell
+.\build.ps1 -MediaPortalPath "C:\Program Files\Team MediaPortal\MediaPortal"
+```
+
+Requires Windows, .NET Framework 4.x and an installed MediaPortal 1.39.
+The build writes `dist\GUIWikipedia-1.39.0.4-AnyCPU.zip` and
+`dist\GUIWikipedia-1.39.0.4.mpe1` plus SHA256 files.
+
+## Test
+
+```powershell
+.\Tests\test.ps1 -Live
+```
+
+The harness compiles against the built plugin and the installed MediaPortal
+assemblies, fetches a German Wikipedia article and downloads its first image.
+Without `-Live` it only compiles the harness.
+
+## Licence
+
+GNU GPL v3. See `LICENSE` and `NOTICE.md`.

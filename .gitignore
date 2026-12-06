@@ -1,0 +1,5 @@
+dist/
+Tests/bin/
+*.user
+*.suo
+.vs/

@@ -1,0 +1,29 @@
+name: Build and test
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate skin XML
+        shell: powershell
+        run: |
+          Get-ChildItem -Recurse -Filter *.xml | ForEach-Object {
+            [xml](Get-Content $_.FullName -Raw) | Out-Null
+            Write-Host "OK $($_.FullName)"
+          }
+      - name: Build and test when MediaPortal is available
+        shell: powershell
+        run: |
+          $mp = 'C:\Program Files\Team MediaPortal\MediaPortal'
+          if (Test-Path (Join-Path $mp 'Core.dll')) {
+            .\build.ps1 -MediaPortalPath $mp
+            .\Tests\test.ps1 -MediaPortalPath $mp
+          } else {
+            Write-Host 'MediaPortal not installed on this runner; plugin build and runtime test skipped.'
+          }

@@ -1,0 +1,50 @@
+{
+  "name": "GUIWikipedia",
+  "id": "5b1c7e3d-9a4f-4c2e-8d6b-1f0a3c5e7b92",
+  "version": [1, 39, 0, 4],
+  "author": "gheitmann",
+  "homepage": "https://github.com/gheitmann/GUIWikipedia",
+  "forum_page": "https://forum.team-mediaportal.com/",
+  "description": "Patched MediaPortal 1.39 Wikipedia plugin with working article images and scrollable image descriptions.",
+  "release_date": "2026-12-06T00:00:00",
+  "files": [
+    {
+      "local": "dist/GUIWikipedia.dll",
+      "dest": "%Plugins%\\Windows\\GUIWikipedia.dll"
+    },
+    {
+      "local": "Skins/DefaultWideHD/wikipedia.xml",
+      "dest": "%Skin%\\DefaultWideHD\\wikipedia.xml"
+    },
+    {
+      "local": "Skins/Backdrop/wikipedia.xml",
+      "dest": "%Skin%\\Backdrop\\wikipedia.xml"
+    },
+    {
+      "local": "Skins/Titan/wikipedia.xml",
+      "dest": "%Skin%\\Titan\\wikipedia.xml"
+    },
+    {
+      "local": "Skins/Apollo/wikipedia.xml",
+      "dest": "%Skin%\\Apollo\\wikipedia.xml"
+    },
+    {
+      "local": "Skins/MayaHD/wikipedia.xml",
+      "dest": "%Skin%\\MayaHD\\wikipedia.xml"
+    },
+    {
+      "local": "Skins/Generic/wikipedia.xml",
+      "dest": "%Skin%\\[DEFAULT]\\wikipedia.xml",
+      "type": "GenericSkinFile",
+      "param": "DefaultWideHD,Backdrop,Titan,Apollo,MayaHD",
+      "update": "NeverOverwrite"
+    },
+    {
+      "local": "Skins/Generic/Media/Wikipedia_background.png",
+      "dest": "%Skin%\\[DEFAULT]\\Media\\Wikipedia_background.png",
+      "type": "GenericSkinFile",
+      "param": "DefaultWideHD,Backdrop,Titan,Apollo,MayaHD",
+      "update": "NeverOverwrite"
+    }
+  ]
+}

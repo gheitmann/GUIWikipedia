@@ -1,0 +1,139 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<window>
+  <id>4711</id>
+  <defaultcontrol>10</defaultcontrol>
+  <allowoverlay>yes</allowoverlay>
+  <controls>
+    <control>
+      <description>Background</description>
+      <type>image</type>
+      <id>1</id>
+      <texture>Wikipedia_background.png</texture>
+      <width>1920</width>
+      <height>1080</height>
+    </control>
+    <control>
+      <description>Search button</description>
+      <type>button</type>
+      <id>10</id>
+      <posX>75</posX>
+      <posY>120</posY>
+      <width>420</width>
+      <height>56</height>
+      <label>137</label>
+      <font>font12</font>
+      <onup>14</onup>
+      <ondown>11</ondown>
+    </control>
+    <control>
+      <description>Local Wikipedia button</description>
+      <type>button</type>
+      <id>11</id>
+      <posX>75</posX>
+      <posY>186</posY>
+      <width>420</width>
+      <height>56</height>
+      <label>200025</label>
+      <font>font12</font>
+      <onup>10</onup>
+      <ondown>12</ondown>
+    </control>
+    <control>
+      <description>Back to text button</description>
+      <type>button</type>
+      <id>14</id>
+      <posX>75</posX>
+      <posY>252</posY>
+      <width>420</width>
+      <height>56</height>
+      <label>2514</label>
+      <font>font12</font>
+      <visible>no</visible>
+      <onup>11</onup>
+      <ondown>12</ondown>
+    </control>
+    <control>
+      <description>Links button</description>
+      <type>button</type>
+      <id>12</id>
+      <posX>75</posX>
+      <posY>318</posY>
+      <width>420</width>
+      <height>56</height>
+      <label>2511</label>
+      <font>font12</font>
+      <onup>11</onup>
+      <ondown>13</ondown>
+    </control>
+    <control>
+      <description>Images button</description>
+      <type>button</type>
+      <id>13</id>
+      <posX>75</posX>
+      <posY>384</posY>
+      <width>420</width>
+      <height>56</height>
+      <label>2515</label>
+      <font>font12</font>
+      <onup>12</onup>
+      <ondown>10</ondown>
+    </control>
+    <control>
+      <description>Article title/searchterm</description>
+      <type>label</type>
+      <id>4</id>
+      <posX>540</posX>
+      <posY>110</posY>
+      <width>1300</width>
+      <visible>no</visible>
+      <label>Article title/searchterm</label>
+      <font>font16</font>
+      <align>left</align>
+      <textcolor>ffffffff</textcolor>
+    </control>
+    <control>
+      <description>Article text</description>
+      <type>textbox</type>
+      <id>20</id>
+      <posX>540</posX>
+      <posY>170</posY>
+      <width>1300</width>
+      <height>760</height>
+      <visible>no</visible>
+      <font>font12</font>
+      <textcolor>ffe0e0e0</textcolor>
+      <spinWidth>43</spinWidth>
+      <spinHeight>43</spinHeight>
+      <spinPosX>1780</spinPosX>
+      <spinPosY>980</spinPosY>
+    </control>
+    <control>
+      <description>Article image</description>
+      <type>image</type>
+      <id>25</id>
+      <posX>540</posX>
+      <posY>170</posY>
+      <width>1300</width>
+      <height>730</height>
+      <visible>no</visible>
+      <texture />
+      <centered>yes</centered>
+      <keepaspectratio>yes</keepaspectratio>
+    </control>
+    <control>
+      <description>Image description</description>
+      <type>textboxscrollup</type>
+      <id>5</id>
+      <posX>540</posX>
+      <posY>900</posY>
+      <width>1300</width>
+      <height>100</height>
+      <visible>no</visible>
+      <label>Image description</label>
+      <font>font12</font>
+      <align>left</align>
+      <textcolor>ffcccccc</textcolor>
+      <scrollStartDelaySec>10</scrollStartDelaySec>
+    </control>
+  </controls>
+</window>
