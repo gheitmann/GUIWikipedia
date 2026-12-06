@@ -64,6 +64,11 @@ assemblies, fetches a German Wikipedia article and downloads its first image.
 Without `-Live` it only compiles the harness. See `VALIDATION.md` for the
 recorded live API and MPE1 install evidence.
 
+## Background
+
+The original investigation is documented in
+[`docs/WIKIPEDIA-PLUGIN-FIX.md`](docs/WIKIPEDIA-PLUGIN-FIX.md).
+
 ## Licence
 
 GNU GPL v3. See `LICENSE` and `NOTICE.md`.
