@@ -61,7 +61,8 @@ The build writes `dist\GUIWikipedia-1.39.0.4-AnyCPU.zip` and
 
 The harness compiles against the built plugin and the installed MediaPortal
 assemblies, fetches a German Wikipedia article and downloads its first image.
-Without `-Live` it only compiles the harness.
+Without `-Live` it only compiles the harness. See `VALIDATION.md` for the
+recorded live API and MPE1 install evidence.
 
 ## Licence
 
