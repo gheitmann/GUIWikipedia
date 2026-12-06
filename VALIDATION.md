@@ -61,6 +61,14 @@ DefaultWideHD/Backdrop/Titan/Apollo/MayaHD skin files and the generic fallback.
 The test tool's `MISS` lines are hardcoded WorldClock expectations and do not
 belong to this package.
 
+## x64 client load
+
+The isolated MediaPortal 1.39 x64 client logged:
+
+```text
+PluginManager: '...\plugins\windows\GUIWikipedia.dll' file version: 1.39.0.0
+```
+
 ## Not yet verified
 
 - Interactive opening of window 4711 in the running x64 client.
