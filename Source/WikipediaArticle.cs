@@ -480,6 +480,26 @@ namespace Wikipedia
       text = Regex.Replace(text, @"<[^>]+>", " ");
       text = text.Replace("'''", string.Empty).Replace("''", string.Empty);
       text = text.Replace("&nbsp;", " ").Replace("&amp;", "&").Replace("&quot;", "\"");
+      // The article parser stops at the inner ]] of a nested link, so the
+      // closing parenthesis of a caption like
+      // "(Kupferstich von [[Matth?us Merian]])" is lost. Balance it here.
+      int opens = 0;
+      int closes = 0;
+      foreach (char c in text)
+      {
+        if (c == '(')
+        {
+          opens++;
+        }
+        else if (c == ')')
+        {
+          closes++;
+        }
+      }
+      if (opens > closes)
+      {
+        text = text + new string(')', opens - closes);
+      }
       text = Regex.Replace(text, @"\s+", " ").Trim();
       return text;
     }

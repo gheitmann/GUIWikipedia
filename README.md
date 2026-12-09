@@ -30,7 +30,7 @@ documented in the original Backdrop investigation. The assembly version stays
 The release page provides an MPE1 (recommended) and a portable ZIP.
 
 1. Close MediaPortal.
-2. Install `GUIWikipedia-1.39.0.4.mpe1`.
+2. Install `GUIWikipedia-1.39.0.5.mpe1`.
 3. The MPE1 replaces `GUIWikipedia.dll` and the `wikipedia.xml` of the included
    skins. It also installs a generic fallback for other skins.
 4. Start MediaPortal and open Wikipedia.
@@ -51,7 +51,7 @@ installing this build.
 
 Requires Windows, .NET Framework 4.x and an installed MediaPortal 1.39.
 The build writes `dist\GUIWikipedia-1.39.0.4-AnyCPU.zip` and
-`dist\GUIWikipedia-1.39.0.4.mpe1` plus SHA256 files.
+`dist\GUIWikipedia-1.39.0.5.mpe1` plus SHA256 files.
 
 ## Test
 

@@ -53,6 +53,14 @@ internal static class TestWikipedia
         }
 
         Type articleType = plugin.GetType("Wikipedia.WikipediaArticle", true);
+        if (title.StartsWith("caption:", StringComparison.OrdinalIgnoreCase))
+        {
+            MethodInfo clean = articleType.GetMethod("CleanDescription",
+                BindingFlags.NonPublic | BindingFlags.Static);
+            string caption = (string)clean.Invoke(null, new object[] { title.Substring("caption:".Length) });
+            Console.WriteLine("CAPTION: " + caption);
+            return caption.EndsWith(")", StringComparison.Ordinal) ? 0 : 1;
+        }
         object article = Activator.CreateInstance(articleType, new object[] { title, language });
 
         string resolvedTitle = (string)articleType.GetMethod("GetTitle").Invoke(article, null);

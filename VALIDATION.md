@@ -1,6 +1,6 @@
-# Validation 1.39.0.4
+﻿# Validation 1.39.0.5
 
-Date: 2026-12-06
+Date: 2026-12-09
 
 ## Build
 
@@ -10,7 +10,17 @@ Date: 2026-12-06
 - `Wikipedia.GUIWikipedia` type loads with the installed MediaPortal
   assemblies.
 - MPE1: 8 files, 8 unique entries, `PlatformCompatibility=AnyCPU`,
-  MediaPortal dependency `1.39.0.0`–`1.99.0.0`.
+  MediaPortal dependency `1.39.0.0`â€“`1.99.0.0`.
+
+## Caption fix
+
+`Tests/test.ps1 -Live -Title "caption:..."` with a nested-link caption:
+
+```text
+CAPTION: Churfürstliche Residenzstadt Berlin und Cöln, um 1645 (Kuperstich von Matthäus Merian)
+```
+
+The closing `)` is restored after the parser cuts at the inner `]]`.
 
 ## Live Wikipedia tests
 
@@ -42,7 +52,7 @@ same ID are unchanged.
 
 ## MPE1 installation
 
-`MpeInstallTest.exe` installed `GUIWikipedia-1.39.0.4.mpe1` into an isolated
+`MpeInstallTest.exe` installed `GUIWikipedia-1.39.0.5.mpe1` into an isolated
 target:
 
 ```text
@@ -73,3 +83,4 @@ PluginManager: '...\plugins\windows\GUIWikipedia.dll' file version: 1.39.0.0
 
 - Interactive opening of window 4711 in the running x64 client.
 - Visual layout on DefaultWideHD and the optional skins.
+
