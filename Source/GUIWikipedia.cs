@@ -47,7 +47,7 @@ namespace Wikipedia
     [SkinControl(13)] protected GUIButtonControl buttonImages = null;
 
     [SkinControl(4)] protected GUILabelControl searchtermLabel = null;
-    [SkinControl(5)] protected GUITextScrollUpControl imagedescLabel = null;
+    [SkinControl(5)] protected GUIControl imagedescLabel = null;
     [SkinControl(20)] protected GUITextControl txtArticle = null;
 
     [SkinControl(25)] protected GUIImage imageControl = null;
@@ -158,7 +158,7 @@ namespace Wikipedia
       base.OnPageLoad();
 
       searchtermLabel.Label = string.Empty;
-      imagedescLabel.Label = string.Empty;
+      SetImageDescription(string.Empty);
       txtArticle.Label = string.Empty;
       language = "Default";
       articletext = string.Empty;
@@ -353,6 +353,28 @@ namespace Wikipedia
       }
     }
 
+    // Control 5 may be a fadelabel (current skins) or a textboxscrollup (older skins).
+    private void SetImageDescription(string text)
+    {
+      text = text ?? string.Empty;
+      GUIPropertyManager.SetProperty("#GUIWikipedia.ImageDescription", text);
+      if (imagedescLabel == null)
+      {
+        return;
+      }
+      GUIFadeLabel fade = imagedescLabel as GUIFadeLabel;
+      if (fade != null)
+      {
+        fade.Label = text;
+        return;
+      }
+      GUITextScrollUpControl scroll = imagedescLabel as GUITextScrollUpControl;
+      if (scroll != null)
+      {
+        scroll.Label = text;
+      }
+    }
+
     private void GetAndDisplayImage(string imagename, string imagedesc)
     {
       WikipediaImage image = new WikipediaImage(imagename, language);
@@ -381,7 +403,7 @@ namespace Wikipedia
         {
           GUIControl.ShowControl(GetID, buttonBack.GetID);
         }
-        imagedescLabel.Label = imagedesc;
+        SetImageDescription(imagedesc);
         imageControl.SetFileName(imagefilename);
       }
       else

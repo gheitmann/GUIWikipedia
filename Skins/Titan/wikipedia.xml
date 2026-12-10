@@ -112,19 +112,18 @@
 	
 	<control>
 		<description>Image description</description>
-		<type>textboxscrollup</type>
+		<type>fadelabel</type>
 		<id>5</id>
 		<posX>685</posX>
 		<posY>87</posY>
 		<visible>no</visible>
-		<label>Image description</label>
+		<label>#GUIWikipedia.ImageDescription</label>
 		<font>TitanLight12</font>
 		<align>left</align>
 		<animation effect="fade" time="250">WindowOpen</animation>
 		<animation effect="fade" time="250">WindowClose</animation>
 	  <width>1000</width>
       <height>80</height>
-      <scrollStartDelaySec>10</scrollStartDelaySec>
     </control>
 
 	<control>

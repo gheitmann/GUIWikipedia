@@ -1,4 +1,4 @@
-﻿<?xml version='1.0' encoding='utf-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <window>
   <id>4711</id>
   <defaultcontrol>10</defaultcontrol>
@@ -258,7 +258,7 @@
     </control>
     <control>
       <description>Image description</description>
-      <type>textboxscrollup</type>
+      <type>fadelabel</type>
       <id>5</id>
       <posX>75</posX>
       <posY>610</posY>
@@ -267,7 +267,7 @@
       <font>font12</font>
       <visible>no</visible>
       <textcolor>FFffffff</textcolor>
-      <label>Image description</label>
+      <label>#GUIWikipedia.ImageDescription</label>
       <align>left</align>
     </control>
     <control>

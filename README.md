@@ -22,15 +22,15 @@ documented in the original Backdrop investigation. The assembly version stays
 - Local image names are sanitised; downloads go to a temporary file and are
   moved into place.
 - Image captions are cleaned of wiki markup and nested links.
-- Control 5 is a `textboxscrollup`, so long image descriptions scroll instead
-  of being clipped.
+- Control 5 is a `fadelabel` bound to `#GUIWikipedia.ImageDescription`; older
+  skins with a `textboxscrollup` on control 5 keep working.
 
 ## Install
 
 The release page provides an MPE1 (recommended) and a portable ZIP.
 
 1. Close MediaPortal.
-2. Install `GUIWikipedia-1.39.0.5.mpe1`.
+2. Install `GUIWikipedia-1.39.0.6.mpe1`.
 3. The MPE1 replaces `GUIWikipedia.dll` and the `wikipedia.xml` of the included
    skins. It also installs a generic fallback for other skins.
 4. Start MediaPortal and open Wikipedia.
@@ -51,7 +51,7 @@ installing this build.
 
 Requires Windows, .NET Framework 4.x and an installed MediaPortal 1.39.
 The build writes `dist\GUIWikipedia-1.39.0.4-AnyCPU.zip` and
-`dist\GUIWikipedia-1.39.0.5.mpe1` plus SHA256 files.
+`dist\GUIWikipedia-1.39.0.6.mpe1` plus SHA256 files.
 
 ## Test
 

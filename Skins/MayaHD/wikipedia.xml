@@ -183,17 +183,16 @@
 	
 	<control>
 		<description>Image description</description>
-		<type>textboxscrollup</type>
+		<type>fadelabel</type>
 		<id>5</id>
 		<posX>469</posX>
 		<posY>87</posY>
 		<visible>no</visible>
-		<label>Image description</label>
+		<label>#GUIWikipedia.ImageDescription</label>
 		<font>font12</font>
 		<align>left</align>
 	  <width>1000</width>
       <height>80</height>
-      <scrollStartDelaySec>10</scrollStartDelaySec>
     </control>
 	
     <control>

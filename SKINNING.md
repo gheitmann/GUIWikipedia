@@ -10,15 +10,15 @@ Window ID: **4711**
 | 12 | button | Linked articles |
 | 13 | button | Images |
 | 4 | label | Article title/search term |
-| 5 | **textboxscrollup** | Image description |
+| 5 | **fadelabel** | Image description (`#GUIWikipedia.ImageDescription`) |
 | 20 | textbox | Article text |
 | 25 | image | Article image |
 
 ## Notes
 
-- Control 5 **must** be `textboxscrollup`; the patched plugin binds
-  `GUITextScrollUpControl`. A plain `label` is rejected and the description
-  does not appear.
+- Control 5 should be a `fadelabel` bound to `#GUIWikipedia.ImageDescription`.
+  The plugin writes the caption into a `GUIFadeLabel` or, for older skins, into
+  a `GUITextScrollUpControl`; a plain `label` is rejected.
 - Keep the control IDs and types unchanged. The plugin binds them with
   `SkinControl` attributes.
 - The stock DefaultWideHD skin has controls 4 and 5 commented out; this

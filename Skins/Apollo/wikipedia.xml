@@ -108,18 +108,17 @@
     </control>
     <control>
       <description>Image description</description>
-      <type>textboxscrollup</type>
+      <type>fadelabel</type>
       <id>5</id>
       <posX>650</posX>
       <posY>300</posY>
       <visible>no</visible>
-      <label>Image description</label>
+      <label>#GUIWikipedia.ImageDescription</label>
       <font>font12</font>
       <align>left</align>
       <width>1000</width>
       <textcolor>eaeaea</textcolor>
       <height>80</height>
-      <scrollStartDelaySec>10</scrollStartDelaySec>
     </control>
     <control style="NoShadow">
       <description>Here is the article text displayed</description>
