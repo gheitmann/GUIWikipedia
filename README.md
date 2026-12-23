@@ -1,5 +1,7 @@
 # Wikipedia plugin for MediaPortal 1.39
 
+Per-skin layouts for all 26 selectable MediaPortal 1.39 skins are included.
+
 Standalone patched **GUIWikipedia** window plugin for MediaPortal 1.39. The
 plugin is independent of any skin project. **DefaultWideHD is the primary
 skin**; Backdrop, Titan, Apollo and MayaHD layouts are included, and a generic

@@ -14,6 +14,15 @@ Window ID: **4711**
 | 20 | textbox | Article text |
 | 25 | image | Article image |
 
+## Installation strategy
+
+The MPE1 installs polished files for Backdrop, Titan and Apollo, per-skin
+layouts for all 26 selectable MediaPortal 1.39 skins (scaled from the generic
+layout to the skin reference resolution), and a generic fallback via
+`GenericSkinFile` into every other installed skin. Stock files on DefaultWideHD,
+LCARS, PureVisionHD 1080 and PureVisionHD 1080 XMAS 2026 are protected with
+`NeverOverwrite`; aMPed imports `aMPed.settings.xml`.
+
 ## Notes
 
 - Control 5 should be a `fadelabel` bound to `#GUIWikipedia.ImageDescription`.
