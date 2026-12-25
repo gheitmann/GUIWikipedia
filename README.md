@@ -1,11 +1,9 @@
 # Wikipedia plugin for MediaPortal 1.39
 
-Per-skin layouts for all 26 selectable MediaPortal 1.39 skins are included.
-
 Standalone patched **GUIWikipedia** window plugin for MediaPortal 1.39. The
 plugin is independent of any skin project. **DefaultWideHD is the primary
-skin**; Backdrop, Titan, Apollo and MayaHD layouts are included, and a generic
-fallback covers other skins.
+skin**; the maintained 1.39 skins own their `wikipedia.xml` layouts (Titan,
+Apollo, Backdrop, MayaHD and all other maintained skins ship them).
 
 The plugin is built from the MediaPortal 1.39 source
 (`mediaportal/WindowPlugins/GUIWikipedia`) with the image and caption fixes
@@ -32,14 +30,15 @@ documented in the original Backdrop investigation. The assembly version stays
 The release page provides an MPE1 (recommended) and a portable ZIP.
 
 1. Close MediaPortal.
-2. Install `GUIWikipedia-1.39.0.6.mpe1`.
-3. The MPE1 replaces `GUIWikipedia.dll` and the `wikipedia.xml` of the included
-   skins. It also installs a generic fallback for other skins.
+2. Install `GUIWikipedia-1.39.0.8.mpe1`. It installs only
+   `Plugins\Windows\GUIWikipedia.dll`.
+3. Use a skin that provides `wikipedia.xml` (Titan, DefaultWideHD, Apollo,
+   Backdrop, MayaHD and the other maintained MediaPortal 1.39 skins do;
+   third-party skins can add their own layouts using the control contract in
+   `SKINNING.md`).
 4. Start MediaPortal and open Wikipedia.
 
-The MPE1 replaces the skin file. Uninstalling removes the patched file; keep a
-backup of the original `wikipedia.xml` if you want to restore the stock skin
-layout. A manual ZIP install is included for users who prefer to copy files.
+A manual ZIP install is included for users who prefer to copy files.
 
 If a previous build was already loaded, remove its entry from
 `%ProgramData%\Team MediaPortal\MediaPortal\IncompatiblePlugins.xml` before
@@ -52,8 +51,13 @@ installing this build.
 ```
 
 Requires Windows, .NET Framework 4.x and an installed MediaPortal 1.39.
-The build writes `dist\GUIWikipedia-1.39.0.4-AnyCPU.zip` and
-`dist\GUIWikipedia-1.39.0.6.mpe1` plus SHA256 files.
+The build writes `dist\GUIWikipedia-1.39.0.8-AnyCPU.zip` and
+`dist\GUIWikipedia-1.39.0.8.mpe1` plus SHA256 files.
+
+## Version
+
+- Package: `1.39.0.8` (the package ships only `Plugins\Windows\GUIWikipedia.dll`,
+  no `%Skin%` files; the window layout is maintained in the skin projects)
 
 ## Test
 

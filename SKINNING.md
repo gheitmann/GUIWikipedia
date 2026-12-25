@@ -14,14 +14,12 @@ Window ID: **4711**
 | 20 | textbox | Article text |
 | 25 | image | Article image |
 
-## Installation strategy
+## Layouts
 
-The MPE1 installs polished files for Backdrop, Titan and Apollo, per-skin
-layouts for all 26 selectable MediaPortal 1.39 skins (scaled from the generic
-layout to the skin reference resolution), and a generic fallback via
-`GenericSkinFile` into every other installed skin. Stock files on DefaultWideHD,
-LCARS, PureVisionHD 1080 and PureVisionHD 1080 XMAS 2026 are protected with
-`NeverOverwrite`; aMPed imports `aMPed.settings.xml`.
+The `wikipedia.xml` layouts are maintained by the skin projects, not by this
+plugin repository or its packages. Titan, DefaultWideHD, Apollo, Backdrop,
+MayaHD and the other maintained MediaPortal 1.39 skins ship their layouts;
+third-party skins can add their own layouts using the control contract below.
 
 ## Notes
 
@@ -30,20 +28,7 @@ LCARS, PureVisionHD 1080 and PureVisionHD 1080 XMAS 2026 are protected with
   a `GUITextScrollUpControl`; a plain `label` is rejected.
 - Keep the control IDs and types unchanged. The plugin binds them with
   `SkinControl` attributes.
-- The stock DefaultWideHD skin has controls 4 and 5 commented out; this
-  repository activates them.
-- Titan, Apollo and MayaHD stock skins use a `label` for control 5; this
-  repository converts only the control whose description is
-  `Image description`.
-- The generic fallback uses `Wikipedia_background.png` and standard
-  `font12`/`font16`; it is installed with `GenericSkinFile`/`NeverOverwrite`,
-  so dedicated skin files win.
-
-## Included layouts
-
-- `Skins\DefaultWideHD\wikipedia.xml` (primary)
-- `Skins\Backdrop\wikipedia.xml`
-- `Skins\Titan\wikipedia.xml`
-- `Skins\Apollo\wikipedia.xml`
-- `Skins\MayaHD\wikipedia.xml`
-- `Skins\Generic\wikipedia.xml` (fallback for other skins)
+- The stock DefaultWideHD skin has controls 4 and 5 commented out; the
+  maintained DefaultWideHD skin in the MediaPortal-1 repository activates them.
+- Titan, Apollo and MayaHD stock skins use a `label` for control 5; the
+  maintained skins use a `fadelabel`.
